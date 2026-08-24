@@ -1,0 +1,17 @@
+{
+  "name": "programacion-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js backend-universidad/src/features/**/*.feature --import backend-universidad/src/features/step_definitions/**/*.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.2.1",
+    "vitest": "^4.1.11"
+  }
+}
